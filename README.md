@@ -30,6 +30,7 @@ print(result)
 
 ## Output:
 ![experiment 1](<../Screenshot 2026-02-03 112132.png>)
+
 ## Result: 
 Thus the solutions for the linear equations are successfully solved using python program
 
